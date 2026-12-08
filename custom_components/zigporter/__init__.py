@@ -40,7 +40,12 @@ async def async_setup(hass: HomeAssistant, config: dict) -> bool:
                 url_path=card_path,
                 path=str(js_file),
                 cache_headers=False,
-            )
+            ),
+            StaticPathConfig(
+                url_path="/zigporter/vendor/lit.js",
+                path=str(static_dir / "vendor" / "lit.js"),
+                cache_headers=False,
+            ),
         ]
     )
     add_extra_js_url(hass, f"{card_path}?v={version}")

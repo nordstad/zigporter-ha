@@ -21,6 +21,7 @@ Custom Home Assistant integration (HACS) that renders a radial Zigbee network ma
   `@websocket_api.require_admin` (topology, device names, scans and history are
   sensitive). New commands must too.
 - **Device links**: the address-to-device-id table is looked up in the device registry on every `network_map`/`history_get` response and is never stored in the SVG, cache or history.
+- **No CDN imports**: the card imports Lit from the vendored `static/vendor/lit.js` (served at `/zigporter/vendor/lit.js`). Runtime CDN imports broke the card when jsDelivr was unreachable (#134).
 - **Manual refresh only** (`DEFAULT_CACHE_TTL = 0`): SVG is cached to disk, user clicks ↻ to re-scan
 - **Disk persistence**: Cache saved to `/config/zigporter/network_map_cache.json`
 - **No auto-refresh**: Scans take 15-70s, too expensive for polling
@@ -32,6 +33,7 @@ Custom Home Assistant integration (HACS) that renders a radial Zigbee network ma
 ```bash
 uv run pytest tests/ -v          # Python tests
 npm test                         # JS tests (coverage must be 100%)
+npm run build:lit                # rebuild static/vendor/lit.js after bumping lit (CI checks it is in sync)
 npx prettier --check "custom_components/zigporter/static/**/*.js" "tests/js/**/*.js" "web-test-runner.config.mjs"
 ```
 

@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build:lit": "esbuild scripts/lit-entry.js --bundle --format=esm --minify --legal-comments=inline --outfile=custom_components/zigporter/static/vendor/lit.js",
     "test": "wtr",
     "test:coverage": "wtr --coverage",
     "format:check": "prettier --check \"custom_components/zigporter/static/**/*.js\" \"tests/js/**/*.js\" \"web-test-runner.config.mjs\"",
@@ -12,6 +13,7 @@
     "@open-wc/testing": "^5.0.0",
     "@web/test-runner": "^1.0.1",
     "@web/test-runner-playwright": "^1.0.2",
+    "esbuild": "0.28.2",
     "lit": "^3.0.0",
     "prettier": "3.10.2"
   }

@@ -52,6 +52,11 @@ class TestAsyncSetup:
 
         assert result is True
         mock_hass.http.async_register_static_paths.assert_called_once()
+        configs = mock_hass.http.async_register_static_paths.call_args.args[0]
+        assert {c.url_path for c in configs} == {
+            "/zigporter/zigporter-network-map-card.js",
+            "/zigporter/vendor/lit.js",
+        }
         mock_add_js.assert_called_once()
         mock_ws.assert_called_once_with(mock_hass)
 

@@ -1,10 +1,4 @@
-import {
-  LitElement,
-  html,
-  css,
-  nothing,
-} from "https://cdn.jsdelivr.net/npm/lit@3/+esm";
-import { unsafeHTML } from "https://cdn.jsdelivr.net/npm/lit@3/directives/unsafe-html.js/+esm";
+import { LitElement, html, css, nothing, unsafeHTML } from "./vendor/lit.js";
 
 const TAP_MAX_MOVE_PX = 6;
 const TAP_MAX_MS = 500;
