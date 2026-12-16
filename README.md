@@ -36,30 +36,26 @@ Supports both **Zigbee2MQTT** and **ZHA** backends.
 ### Home Assistant Marketplace
 
 On Home Assistant 2026.11 or newer, install Zigporter through the Marketplace.
-Zigporter is not yet listed in the default catalog, so add it as a custom
-repository.
 
-The button below opens Zigporter in the Marketplace and requires My Home
-Assistant to be configured:
+1. Go to **Settings → Marketplace → Browse** and search for **Zigporter**.
+2. Open **Zigporter** and select **Install**.
+3. Restart Home Assistant if prompted.
+
+If Zigporter doesn't appear, make sure **Filters → Source** includes
+**Community catalog**.
+
+You can also open Zigporter directly using the button below, which requires
+My Home Assistant to be configured:
 
 [![Open Zigporter in the Home Assistant Marketplace or HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=nordstad&repository=zigporter-ha&category=integration)
-
-If the repository is not added automatically:
-
-1. Go to **Settings → Marketplace** and select **Custom repositories** from the
-   three-dot menu.
-2. Add `nordstad/zigporter-ha` with the type **Integration**.
-
-Then find Zigporter in the Marketplace, install it, and restart Home Assistant.
 
 ### HACS (older Home Assistant versions)
 
 On Home Assistant versions older than 2026.11, use HACS instead:
 
-1. Open HACS and select **Custom repositories** from the three-dot menu.
-2. Add `nordstad/zigporter-ha` with the type **Integration**.
-3. Find Zigporter and install it.
-4. Restart Home Assistant.
+1. Open HACS and search for **Zigporter**.
+2. Open **Zigporter** and select **Download**.
+3. Restart Home Assistant.
 
 ### Manual
 
