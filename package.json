@@ -15,6 +15,6 @@
     "@web/test-runner-playwright": "^1.0.2",
     "esbuild": "0.28.2",
     "lit": "^3.0.0",
-    "prettier": "3.10.2"
+    "prettier": "3.10.3"
   }
 }
