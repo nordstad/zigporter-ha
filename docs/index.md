@@ -52,6 +52,6 @@ Zigporter was featured by [BeardedTinker](https://www.youtube.com/@BeardedTinker
 
 ## Related: Zigporter CLI
 
-This HACS integration is the Home Assistant-native companion to [**Zigporter CLI**](https://github.com/nordstad/zigporter) — a terminal tool for migrating ZHA ↔ Z2M, cascade-renaming entities, and exporting network maps.
+This HACS integration is the Home Assistant-native companion to [**Zigporter CLI**](https://github.com/nordstad/zigporter) — a terminal tool for finding broken references, renaming and replacing entities and devices with every reference updated (and undoable), and migrating ZHA ↔ Z2M. The network map is only available here: the CLI's `network-map` command was removed in Zigporter CLI 2.0.
 
 [CLI Documentation](https://nordstad.github.io/zigporter/) · [Interactive demo](https://nordstad.github.io/zigporter/interactive-demo/)
