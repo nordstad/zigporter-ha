@@ -177,13 +177,16 @@ This Home Assistant integration is the companion to
 [**Zigporter CLI**](https://github.com/nordstad/zigporter) — a terminal tool for
 managing your Zigbee network:
 
+- **Audit** — find references to entities and devices that no longer exist in
+  automations, scripts, scenes, dashboards and helpers, and fix them
+- **Replace and rename** devices and entities, with every reference updated and
+  every change undoable
 - **Migrate** devices between ZHA and Zigbee2MQTT (both directions) with
   automated entity/dashboard cascade
-- **Rename** devices and entities with full HA reference updates (automations,
-  scripts, dashboards)
-- **Network map** — the same radial SVG visualization, exported as a standalone
-  file
 - **Stale device cleanup** — find and remove offline/ghost devices
+
+The network map is only available in this integration: the CLI's `network-map`
+command was removed in Zigporter CLI 2.0.
 
 Install via `uv tool install zigporter`, `pip install zigporter`, or
 `brew tap nordstad/zigporter && brew install zigporter`.
